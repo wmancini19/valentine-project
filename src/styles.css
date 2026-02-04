@@ -99,7 +99,7 @@ body::before {
 }
 
 .yesButton {
-  transition: color 1.5s ease, background 0.25s ease, transform 0.15s ease,
+  transition: background 0.25s ease, transform 0.15s ease,
     border-radius 0.25s ease;
   background: white;
 }
@@ -150,5 +150,5 @@ body::before {
 }
 
 .App.centered .yesButton {
-  color: #ff002f !important;
+  color: #000000 !important;
 }
